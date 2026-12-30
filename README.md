@@ -1,5 +1,8 @@
 # Talkie
 
+> **Archived in December 2026.** I've stopped working on Talkie and this repository is read-only.
+> The code and the last releases are still here if you want to use them or fork it.
+
 **The modern notepad.**
 
 Set up one shortcut to immediately transcribe notes to a markdown file. It can be combined with an Openclaw instance to immediately speak to an agent, or used with Obsidian as a voice notes platform.
